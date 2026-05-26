@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Glue Lock",
+        "description": "Enter your Glue Home API key",
+        "data": {
+          "api_key": "API Key"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid API key",
+      "cannot_connect": "Could not connect to Glue API"
+    },
+    "abort": {
+      "already_configured": "Glue Lock is already configured"
+    }
+  }
+}

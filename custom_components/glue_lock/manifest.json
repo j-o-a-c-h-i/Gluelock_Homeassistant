@@ -1,0 +1,10 @@
+{
+  "domain": "glue_lock",
+  "name": "Glue Lock",
+  "version": "1.0.0",
+  "config_flow": true,
+  "documentation": "https://github.com/GlueHome/homebridge-plugin",
+  "requirements": [],
+  "iot_class": "cloud_polling",
+  "codeowners": []
+}
